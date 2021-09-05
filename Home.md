@@ -1,4 +1,7 @@
-Welcome to the FE wiki!
+Welcome to the Feature engineering Wiki page
+
+This assignment helps on learning of supervised learning text classification model in Python.
+ This model has various parts such as data creation, classification and Model training, following are the algorithms used.
 
 
 
