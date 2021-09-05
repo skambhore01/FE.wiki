@@ -54,7 +54,7 @@ news_df.to_excel("articles.xlsx")
 
 # reading bbc dataset
 
-df_bbc = pd.read_csv('Y:\\Masters_Content\\Feature_Engineering\\Lab1\\Data\\News_dataset.csv', sep=';')
+df_bbc = pd.read_csv('Y/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/News_dataset.csv', sep=';')
 
 # creating autonomous category
 news_df['Category'] = 'autonomous car'
@@ -71,7 +71,7 @@ frames = [df_auto,df_bbc]
 df_final_news = pd.DataFrame(pd.concat(frames,ignore_index = True))
 
 # saving the dataframe to csv
-df_final_news = df_final_news.to_csv('Y:\\Masters_Content\\Feature_Engineering\\Lab1\\Data\dataset.csv')
+df_final_news = df_final_news.to_csv('/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/dataset.csv')
 ```
 
 # EDA
@@ -92,7 +92,7 @@ warnings.filterwarnings("ignore")
 
 # loading dataset
 
-df_path = "Y:/Masters_Content/Feature_Engineering/Lab1/Data/"
+df_path = "/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/"
 df_path2 = df_path + 'dataset.csv'
 df = pd.read_csv(df_path2)
 
@@ -209,7 +209,7 @@ import numpy as np
 
 # First of all we'll load the dataset:
 
-path_df = r"Y:\Masters_Content\Feature_Engineering\Lab1\Codes\News_dataset.pickle"
+path_df = r"/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/News_dataset.pickle"
 
 with open(path_df, 'rb') as data:
     df = pickle.load(data)
@@ -412,27 +412,27 @@ import seaborn as sns
 import pandas as pd
 
 # Loading Data
-path_df = "Pickles/df.pickle"
+path_df = "/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/df.pickle"
 with open(path_df, 'rb') as data:
     df = pickle.load(data)
 
 # features_train
-path_features_train = "Pickles/features_train.pickle"
+path_features_train = "/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/features_train.pickle"
 with open(path_features_train, 'rb') as data:
     features_train = pickle.load(data)
 
 # labels_train
-path_labels_train = "Pickles/labels_train.pickle"
+path_labels_train = "/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/labels_train.pickle"
 with open(path_labels_train, 'rb') as data:
     labels_train = pickle.load(data)
 
 # features_test
-path_features_test = "Pickles/features_test.pickle"
+path_features_test = "/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/features_test.pickle"
 with open(path_features_test, 'rb') as data:
     features_test = pickle.load(data)
 
 # labels_test
-path_labels_test = "Pickles/labels_test.pickle"
+path_labels_test = "/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/labels_test.pickle"
 with open(path_labels_test, 'rb') as data:
     labels_test = pickle.load(data)
 
@@ -792,27 +792,27 @@ import pandas as pd
 # loading data
 
 # Dataframe
-path_df = "Pickles/df.pickle"
+path_df = "/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/df.pickle"
 with open(path_df, 'rb') as data:
     df = pickle.load(data)
 
 # features_train
-path_features_train = "Pickles/features_train.pickle"
+path_features_train = "/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/features_train.pickle"
 with open(path_features_train, 'rb') as data:
     features_train = pickle.load(data)
 
 # labels_train
-path_labels_train = "Pickles/labels_train.pickle"
+path_labels_train = "/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/labels_train.pickle"
 with open(path_labels_train, 'rb') as data:
     labels_train = pickle.load(data)
 
 # features_test
-path_features_test = "Pickles/features_test.pickle"
+path_features_test = "/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Data/features_test.pickle"
 with open(path_features_test, 'rb') as data:
     features_test = pickle.load(data)
 
 # labels_test
-path_labels_test = "Pickles/labels_test.pickle"
+path_labels_test = "/Users/tissatechnolgy/Desktop/UNTProject/ICE-1/Datalabels_test.pickle"
 with open(path_labels_test, 'rb') as data:
     labels_test = pickle.load(data)
 
